@@ -3,3 +3,11 @@
 
 /* API section hierarchy: existing theme and responsive layout are preserved. */
 .sidebar .api-nav-label{margin-top:22px;margin-bottom:8px}.sidebar a.nav-subpage{padding-left:28px}
+
+article .diagram{margin:22px 0 16px}
+article .diagram img,.image-dialog img{background:#202124;border-radius:12px}
+article .diagram img{margin:0 0 8px}
+.diagram figcaption{font-size:13px;color:var(--muted)}
+article .key{display:grid;grid-template-columns:max-content 1fr;gap:0 15px;margin-bottom:32px}
+.key dt,.key dd{padding:9px 0;margin:0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.55}
+.key dt{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
